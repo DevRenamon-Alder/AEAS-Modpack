@@ -1,0 +1,14 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    uses: Project-Holon/katalogos/.github/workflows/build-mod.yml@main
+    # with:
+    #   mod-dir: path/to/the/mod/folder   (default: mod)
+    #   build: sh build.sh                (a step before packing; clang and
+    #                                      lld are installed for it, to build
+    #                                      a wasm module)
