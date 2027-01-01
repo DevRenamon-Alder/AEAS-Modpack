@@ -1,0 +1,3 @@
+option skin         choice  "Choose a skin to play as."  Default|Courtney (not working rn)
+option lock_forest  choice  "Shiny Lock Entree Forest?"  Yes|No
+option shine_odds  choice  "Shiny Odds"  1 in 8192 (base)|1 in 2731 (shiny charm)|1 in 1024 (masuda + charm)|1 in 512|1 in 256|1 in 128|1 in 64

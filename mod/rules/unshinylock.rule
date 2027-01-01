@@ -1,0 +1,6 @@
+language 1
+rule unshinylock on mon.create
+    when setting.lock_forest == 1
+    when zone >= 280
+    when zone <= 288
+    do set event.shiny_mode 2

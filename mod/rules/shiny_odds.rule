@@ -1,0 +1,16 @@
+language 1
+rule shiny_odds on mon.create
+    when setting.shine_odds == 0
+        do set event.shiny_odds 8192
+    when setting.shine_odds == 1
+        do set event.shiny_odds 2731
+    when setting.shine_odds == 2
+        do set event.shiny_odds 10224
+    when setting.shine_odds == 3
+        do set event.shiny_odds 512
+    when setting.shine_odds == 4
+        do set event.shiny_odds 256
+    when setting.shine_odds == 5
+        do set event.shiny_odds 128
+    when setting.shine_odds == 6
+        do set event.shiny_odds 64
