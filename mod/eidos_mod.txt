@@ -5,7 +5,7 @@ description = shiny rate toggles | unshiny lock entree forest | courtney oras pl
 author = Clamberrr
 version = 0.1.0
 icon = icon.png
-tags = cosmetic, shiny, dream world, entralink, entree forest, shiny odds
+tags = cosmetic, shiny, dream world
 link = Clamberrr's dream world page | https://pkmnclassic-gl.net/profile/?id=366
 eidos = 0.3.0
 rule = mon.create rules/shiny_odds.rule
