@@ -1,13 +1,19 @@
 # Written by kenon.
-name = Amber's Epicly Amberstyle Modpack 0.1.0
+name = Amber's Epicly Amberstyle Modpack 0.1.1
 order = 0
-description = shiny rate toggles | unshiny lock entree forest | courtney oras player sprite planned
+description = shiny rate toggles | unshiny lock entree forest | courtney oras player sprite planned | some romhacky toggles planned
 author = Clamberrr
-version = 0.1.0
+version = 0.1.1
 icon = icon.png
-tags = cosmetic, shiny, dream world
+tags = quality of life
 link = Clamberrr's dream world page | https://pkmnclassic-gl.net/profile/?id=366
 eidos = 0.3.0
-rule = mon.create rules/shiny_odds.rule
 rule = mon.create rules/unshinylock.rule
+rule = mon.create rules/base_shiny_odds.rule
+rule = mon.create rules/shiny_512.rule
+rule = mon.create rules/shiny_256.rule
+rule = mon.create rules/shiny_128.rule
+rule = mon.create rules/shiny_64.rule
 settings = options.txt
+rule = mon.create rules/masuda_charm.rule
+rule = mon.create rules/shiny_charm.rule

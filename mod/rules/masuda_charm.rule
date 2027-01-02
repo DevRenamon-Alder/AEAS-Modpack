@@ -1,0 +1,4 @@
+language 1
+rule masuda_charm on mon.create
+    when setting.shine_odds == 2
+    do set event.shiny_odds 1024
